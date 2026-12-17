@@ -1143,6 +1143,36 @@
       .section-head, .fact-card, .status-card, .proof-card, .faq-card, .journal-box, .journal-side, .endpoint-item { opacity: 1 !important; transform: none !important; filter: none !important; }
     }
   </style>
+  <style id="arcade-90s">
+    :root {
+      --bg:#100b2b; --ink:#f7f2ff; --muted:#b9afd5; --accent:#ff4bd8;
+      --cyan:#42f5ff; --acid:#d6ff42; --line:rgba(160,145,255,.42);
+      --panel:rgba(24,17,59,.94); --panel-strong:#19113e;
+      --sans:"Trebuchet MS",Verdana,sans-serif; --mono:"Lucida Console",Consolas,monospace;
+      --radius-lg:5px; --radius-md:4px; --radius-sm:3px;
+    }
+    body { background-color:#100b2b; background-image:linear-gradient(rgba(24,18,62,.78),rgba(14,9,39,.92)), repeating-linear-gradient(0deg,transparent 0 3px,rgba(66,245,255,.055) 3px 4px); }
+    body::after { content:"";position:fixed;inset:0;z-index:30;pointer-events:none;opacity:.18;background:repeating-linear-gradient(0deg,transparent 0 3px,#000 4px); }
+    .shell { max-width:1280px }
+    .topbar,.section,.footer-grid,.hero-card,.fact-card,.status-card,.proof-card,.faq-card,.footer-card,.journal-box,.journal-side,.endpoint-item {
+      border:2px solid #7960d8!important; border-radius:4px!important; background:linear-gradient(145deg,rgba(35,25,82,.97),rgba(18,13,51,.97))!important;
+      box-shadow:4px 4px 0 #08051a, inset 0 0 0 1px rgba(66,245,255,.13)!important; backdrop-filter:none!important;
+    }
+    .topbar { box-shadow:4px 4px 0 #08051a,0 0 20px rgba(66,245,255,.16)!important }
+    .hero-grid::before { background:linear-gradient(90deg,rgba(22,15,61,.97),rgba(37,20,86,.74));border-block:2px solid #7960d8 }
+    h1,h2,h3 { text-shadow:3px 3px 0 #541c94 }
+    h1 { color:#fff;letter-spacing:.015em }
+    .eyebrow,.section-kicker,.topbar-title { color:var(--acid)!important }
+    .button,.pill-link { border:2px solid #8e72f7!important;border-radius:3px!important;box-shadow:2px 2px 0 #09051c; }
+    .button-primary { color:#160b37!important;background:linear-gradient(#e6ff54,#a8e92b)!important;box-shadow:3px 3px 0 #08051a,0 0 16px rgba(214,255,66,.28)!important }
+    .button-secondary,.pill-link { background:#24184f!important }
+    .signal { border-radius:3px;background:#301c65;border-color:#ff4bd8;color:#fff }
+    .status-dot { border-radius:0;box-shadow:0 0 12px #42f5ff }
+    .status-good,.proof-card a,.footer-card a,.inline-link { color:var(--cyan)!important }
+    .hero-card img { border:3px solid var(--cyan);border-radius:2px;box-shadow:4px 4px 0 #08051a,0 0 22px rgba(66,245,255,.25) }
+    ::selection { color:#100b2b;background:var(--acid) }
+    @media(max-width:640px){.topbar{position:relative;top:auto}.hero-grid{margin-bottom:45px}}
+  </style>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
